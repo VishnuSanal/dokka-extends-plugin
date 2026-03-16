@@ -5,8 +5,8 @@ plugins {
     signing
 }
 
-group = "org.example"
-version = "1.0-SNAPSHOT"
+group = "com.vishnu"
+version = "1.0.0"
 
 repositories {
     mavenCentral()
@@ -48,9 +48,9 @@ publishing {
             artifact(javadocJar)
 
             pom {
-                name.set("Dokka template plugin")
-                description.set("This is a plugin template for Dokka")
-                url.set("https://github.com/Kotlin/dokka-plugin-template/")
+                name.set("Dokka Known Subclasses Plugin")
+                description.set("This is a plugin for listing the classes that extends the current class")
+                url.set("https://github.com/VishnuSanal/dokka-known-subclasses-plugin/")
 
                 licenses {
                     license {
@@ -62,16 +62,16 @@ publishing {
 
                 developers {
                     developer {
-                        id.set("JetBrains")
-                        name.set("JetBrains Team")
-                        organization.set("JetBrains")
-                        organizationUrl.set("https://www.jetbrains.com")
+                        id.set("VishnuSanal")
+                        name.set("Vishnu Sanal T")
+                        organization.set("Open Wallet Foundation")
+                        organizationUrl.set("https://openwallet.foundation/")
                     }
                 }
 
                 scm {
-                    connection.set("scm:git:git://github.com/Kotlin/dokka-plugin-template.git")
-                    url.set("https://github.com/Kotlin/dokka-plugin-template/tree/master")
+                    connection.set("scm:git:git://github.com/VishnuSanal/dokka-known-subclasses-plugin.git")
+                    url.set("https://github.com/VishnuSanal/dokka-known-subclasses-plugin/tree/master")
                 }
             }
         }
